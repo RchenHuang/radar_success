@@ -24,7 +24,12 @@ def generate_launch_description():
             name="rosbag_player_node",
             parameters=[
                 {
+<<<<<<< HEAD
                     "rosbag_file":"/home/sgant/Documents/T-DT_Radar-main/rosbag/rosbag.db3"
+=======
+                    "rosbag_file":
+                    "/home/aur/run/T-DT_Radar-main/rosbag.db3"
+>>>>>>> bea2704674dfcea26e035419f87a866e126f9052
                 }
             ],
             extra_arguments=[{"use_intra_process_comms": True}],

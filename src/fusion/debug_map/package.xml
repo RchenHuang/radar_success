@@ -8,6 +8,10 @@
   <license>TODO: License declaration</license>
 
   <buildtool_depend>ament_cmake</buildtool_depend>
+<<<<<<< HEAD
+=======
+  <buildtool_depend>ament_cmake_auto</buildtool_depend>
+>>>>>>> bea2704674dfcea26e035419f87a866e126f9052
 
   <test_depend>ament_lint_auto</test_depend>
   <test_depend>ament_lint_common</test_depend>
