@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<library path="libradar_detect">
+  <class name="tdt_radar::Detect"
+         type="tdt_radar::Detect"
+         base_class_type="rclcpp::Node">
+    <description>Radar + Camera detection component.</description>
+  </class>
+</library>
+
+<library path="libradar_resolve">
+  <class name="tdt_radar::Resolve"
+         type="tdt_radar::Resolve"
+         base_class_type="rclcpp::Node">
+    <description>Radar resolve component.</description>
+  </class>
+</library>
+
+<library path="libradar_calibrate">
+  <class name="tdt_radar::Calibrate"
+         type="tdt_radar::Calibrate"
+         base_class_type="rclcpp::Node">
+    <description>Radar calibration component.</description>
+  </class>
+</library>
+
+<library path="libradar_camera">
+  <class name="tdt_vision::NodeCamera"
+         type="tdt_vision::NodeCamera"
+         base_class_type="rclcpp_components::NodeFactory">
+    <description>HikRobot Camera Driver Component.</description>
+  </class>
+</library>
