@@ -1,8 +1,4 @@
-<<<<<<< HEAD
 image: ../../../config/RM2025.png
-=======
-image: /home/aur/run/T-DT_Radar-main/config/RM2025.png
->>>>>>> bea2704674dfcea26e035419f87a866e126f9052
 mode: raw 
 resolution: 0.015376167
 origin: [0.0, 0.0, 0.0]
